@@ -145,9 +145,11 @@ g3 -inc -shuffle -n=5
 g4 --length 5 --total 21 -ord
 ```
 
-## 更多示例
+## 拓展阅读
 
-可以在 [GitHub](https://github.com/MikeMirzayanov/testlib/tree/master/generators) 中找到．
+-   [Testlib generators 示例仓库](https://github.com/MikeMirzayanov/testlib/tree/master/generators)．
+
+## 参考资料与注释
 
 **本文主要翻译自 [Генераторы на testlib.h - Codeforces](https://codeforces.com/blog/entry/18291)．新特性翻译自 [Testlib: Opts—parsing command line options](https://codeforces.com/blog/entry/72702)．`testlib.h` 的 GitHub 存储库为 [MikeMirzayanov/testlib](https://github.com/MikeMirzayanov/testlib)．**
 
