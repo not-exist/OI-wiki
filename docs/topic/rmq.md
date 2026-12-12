@@ -243,3 +243,7 @@ Four Russians 是一个由四位俄罗斯籍的计算机科学家提出来的基
 ### 习题
 
 [\[BJOI 2020\] 封印](https://loj.ac/problem/3298)：SAM+RMQ
+
+## 参考资料与注释
+
+[洛谷-P3793 由乃救爷爷 题解](https://www.luogu.com.cn/problem/solution/P3793) 
