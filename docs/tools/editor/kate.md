@@ -137,7 +137,7 @@ Kate 自 19.12 起支持 LSP Client，最初仅支持 C/C++、D、Fortran、Go�
 
 ##### 手写配置添加
 
-进入配置页面后，点击左下角 `添加`→`添加工具`，然后按提示填写即可．可以参照 [此文档（英文）](https://docs.kde.org/trunk_kf6/en/kate/kate/kate-application-plugin-external-tools.html) 来编写自己的外部工具配置．注意可点击如下标志查看可使用的变量．
+进入配置页面后，点击左下角 `添加`→`添加工具`，然后按提示填写即可．格式可参照 [Kate 外部工具插件文档（英文）](https://docs.kde.org/trunk_kf6/en/kate/kate/kate-application-plugin-external-tools.html)．注意可点击如下标志查看可使用的变量．
 
 ![](images/kate-3-var.png)
 
@@ -168,13 +168,14 @@ Kate 自 19.12 起支持 LSP Client，最初仅支持 C/C++、D、Fortran、Go�
 
 启用该特性后，Kate 会在每一行后面以较浅字体显示在 Git 中最后于什么时间被谁修改，将鼠标移动到文字上会出现一个悬浮窗显示 commit 的具体信息．
 
-## 相关外部链接
+## 拓展阅读
 
 -   [The Kate Handbook](https://docs.kde.org/stable_kf6/en/kate/kate/kate.pdf)
 -   [关于如何手写自己的 LSP 客户端配置（英文）](https://docs.kde.org/trunk_kf6/en/kate/kate/kate-application-plugin-lspclient.html#Configuration)
--   [关于如何手写自己的外部工具配置（英文）](https://docs.kde.org/trunk_kf6/en/kate/kate/kate-application-plugin-external-tools.html)
 
-## 参考资料与脚注
+## 参考资料与注释
+
+-   [关于如何手写自己的外部工具配置（英文）](https://docs.kde.org/trunk_kf6/en/kate/kate/kate-application-plugin-external-tools.html)
 
 [^ref1]: [Arch Linux 中对该包的描述](https://archlinux.org/packages/extra/x86_64/kate/) 中，其可选依赖了 `konsole`，描述为 `open a terminal in Kate`（在 Kate 中打开一个终端）．
 
