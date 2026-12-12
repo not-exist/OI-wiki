@@ -28,7 +28,7 @@ TeX Live 和 MikTeX 都带有 TeXworks 编辑器，你也可以安装功能更�
 
 TeX 有多种格式，如 Plain TeX 和 LaTeX．现在一般使用 LaTeX 格式．所以，你需要使用与你所使用的格式打包在一起的引擎．如对于 pdfTeX，你需要使用 pdfLaTeX，对于 XeTeX 则是 XeLaTeX．
 
-扩展阅读：[TeX 引擎、格式、发行版之介绍](https://liam.page/2018/11/26/introduction-to-TeX-engine-format-and-distribution/)．
+关于 TeX 引擎、格式与发行版的进一步介绍，可查阅 [拓展阅读](#拓展阅读) 中的第一项资料．
 
 ### 环境配置
 
@@ -493,7 +493,7 @@ $$
     
     或在行间公式中使用 `aligned` 环境．它们的名字后面加上星号后，公式就不带标号了．
     
-    详见 [更多阅读](#更多阅读) 中第一篇资料的「4.4 多行公式」．
+    详见 [参考资料与注释](#参考资料与注释) 中第一项资料的「4.4 多行公式」．
 
 ### 数学符号
 
@@ -661,18 +661,22 @@ Natbib 包也有三种格式：**plainnat**，**abbrvnat** 和 **unsrtnat**，�
 
 $\rightarrow$ 在同一文件夹下新建一个同名的 BibTeX 文件，用正确的格式输入参考文献的信息．$\rightarrow$ 切换到 TeX 文档，并使用 `\cite`，`\bibliographystyle` 和 `\bibliography` 命令来引用文献．$\rightarrow$ 编译 TeX 文件．$\rightarrow$ 切换到 BibTeX 文件，并编译（点击 **Typeset** 按钮）$\rightarrow$ 切换到 TeX 文件并编译它 **两次**，然后核对 PDF 文档．
 
-## 更多阅读
+## 拓展阅读
 
--   一份（不太）简短的 LATEX 2ε 介绍 <https://github.com/CTeX-org/lshort-zh-cn/releases/download/v6.02/lshort-zh-cn.pdf> 或 112 分钟了解 LaTeX 2ε.
+-   [TeX 引擎、格式、发行版之介绍](https://liam.page/2018/11/26/introduction-to-TeX-engine-format-and-distribution/)．
 
--   LaTeX Project <http://www.latex-project.org/> Official website - has links to documentation, information about installing LATEX on your own computer, and information about where to look for help.
+-   [LaTeX Project](http://www.latex-project.org/)：LaTeX 官方网站，提供文档、安装信息和帮助信息．
 
--   LaTeX Wikibook <http://en.wikibooks.org/wiki/LaTeX/> Comprehensive and clearly written, although still a work in progress. A downloadable PDF is also available.
+-   [Comparison of TeX Editors - Wikipedia](http://en.wikipedia.org/wiki/Comparison_of_TeX_editors)：帮助选择 LaTeX 编辑器．
 
--   Comparison of TeX Editors on Wikipedia <http://en.wikipedia.org/wiki/Comparison_of_TeX_editors> Information to help you to choose which L A TEX editor to install on your own computer.
+-   [TeX Live](http://www.tug.org/texlive/)：LaTeX 文档制作系统，适用于 Unix 和 Windows，并为 macOS 用户提供 MacTeX 的链接．
 
--   TeX Live <http://www.tug.org/texlive/>"An easy way to get up and running with the TeX document production system". Available for Unix and Windows (links to MacTeX for MacOSX users). Includes the TeXworks editor.
+## 参考资料与注释
 
--   Workbook Source Files <http://edin.ac/17EQPM1> Download the .tex file and other files needed to compile this workbook.
+-   [一份（不太）简短的 LATEX 2ε 介绍](https://github.com/CTeX-org/lshort-zh-cn/releases/download/v6.02/lshort-zh-cn.pdf)．
 
-**本文译自 [http://www.docs.is.ed.ac.uk/skills/documents/3722/3722-2014.pdf](https://web.archive.org/web/20220309055041/http://www.docs.is.ed.ac.uk/skills/documents/3722/3722-2014.pdf)**, 依据其他文献略有修改．
+-   [LaTeX Wikibook](http://en.wikibooks.org/wiki/LaTeX/)．
+
+-   [Workbook Source Files](http://edin.ac/17EQPM1)．
+
+**本文译自 [原始教材 PDF](https://web.archive.org/web/20220309055041/http://www.docs.is.ed.ac.uk/skills/documents/3722/3722-2014.pdf)**，依据其他文献略有修改．
