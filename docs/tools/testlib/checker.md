@@ -256,4 +256,6 @@ int main(int argc, char* argv[]) {
 -   wcmp：按顺序比较字符串（不带空格，换行符等空白字符）．
 -   yesno：比较 YES 和 NO，大小写不敏感．
 
-    **本文主要翻译自 [Checkers with testlib.h - Codeforces](https://codeforces.com/blog/entry/18431)．`testlib.h` 的 GitHub 存储库为 [MikeMirzayanov/testlib](https://github.com/MikeMirzayanov/testlib)．**
+## 参考资料与注释
+
+**本文主要翻译自 [Checkers with testlib.h - Codeforces](https://codeforces.com/blog/entry/18431)．`testlib.h` 的 GitHub 存储库为 [MikeMirzayanov/testlib](https://github.com/MikeMirzayanov/testlib)．**
