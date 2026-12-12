@@ -64,4 +64,6 @@ int main(int argc, char** argv) {
 }
 ```
 
+## 参考资料与注释
+
 **本文主要翻译自 [Interactors with testlib.h - Codeforces](https://codeforces.com/blog/entry/18455)．`testlib.h` 的 GitHub 存储库为 [MikeMirzayanov/testlib](https://github.com/MikeMirzayanov/testlib)．**
